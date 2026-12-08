@@ -1,0 +1,11 @@
+menu "Wi-Fi credentials"
+
+    config P4WIFI_SSID
+        string "Wi-Fi SSID"
+        default "myssid"
+
+    config P4WIFI_PASS
+        string "Wi-Fi password"
+        default ""
+
+endmenu
