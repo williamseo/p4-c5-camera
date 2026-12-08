@@ -52,6 +52,7 @@ cd firmware/c5-flasher && idf.py set-target esp32p4 && idf.py -p /dev/ttyACM0 fl
 | `configs/video-server/` | sdkconfig + ISP 튜닝 JSON + 전력절약 패치 |
 | `docs/TROUBLESHOOTING.md` | **SDIO가 죽어 보이는 8가지 함정** (먼저 읽기) |
 | `docs/HARDWARE.md` | 배선, 핀맵, 전원, 안테나 |
+| `docs/RESOURCES.md` | 벤더/업스트림 링크 모음 (회로도, 데이터시트, 컴포넌트, RPi DSI 드라이버) |
 | `docs/TUNING.md` | JPEG 품질/해상도/ISP 디노이즈 수치 |
 
 ## 이 레포가 필요한 이유

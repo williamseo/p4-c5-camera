@@ -52,6 +52,7 @@ cd firmware/c5-flasher && idf.py set-target esp32p4 && idf.py -p /dev/ttyACM0 fl
 | `configs/video-server/` | sdkconfig + ISP 调优 JSON + 省电关闭补丁 |
 | `docs/TROUBLESHOOTING.md` | **让 SDIO 看起来"死了"的 8 个陷阱**（先读这个） |
 | `docs/HARDWARE.md` | 接线、引脚图、供电、天线 |
+| `docs/RESOURCES.md` | 厂商/上游链接汇总（原理图、数据手册、组件、RPi DSI 驱动） |
 | `docs/TUNING.md` | JPEG 质量/分辨率/ISP 降噪的实测数据 |
 
 ## 为什么需要这个仓库

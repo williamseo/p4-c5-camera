@@ -52,6 +52,7 @@ After that the P4 boots, links to the C5 over SDIO, joins Wi-Fi and serves:
 | `configs/video-server/` | sdkconfig + ISP tuning JSON + patch for the camera web server |
 | `docs/TROUBLESHOOTING.md` | **The 8 traps** that make SDIO look dead (read this first) |
 | `docs/HARDWARE.md` | Wiring, pin map, power, antenna |
+| `docs/RESOURCES.md` | curated vendor/upstream links (schematic, datasheet, components, RPi DSI driver) |
 | `docs/TUNING.md` | JPEG quality / resolution / ISP denoise trade-offs with numbers |
 
 ## Why this repo exists
