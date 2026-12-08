@@ -1,5 +1,7 @@
 # p4-c5-camera
 
+**English** · [한국어](README.ko.md) · [中文](README.zh-CN.md)
+
 **ESP32-P4 + ESP32-C5 (Waveshare ESP32-P4-NANO-WIFI6-DB): working Wi-Fi 6 + OV5647 1080p camera over SDIO** — plus the tooling and notes that were needed to get there.
 
 This repo is the distilled result of a bring-up where the board *looked* broken at every layer (blank C5, host-library mismatch, chip-target mismatch). Everything below is verified on real hardware.
